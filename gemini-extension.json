@@ -1,0 +1,11 @@
+{
+  "name": "showrunner",
+  "version": "1.0.0",
+  "description": "Use your Showrunner workspace from Gemini CLI: search and read chats, notes, tasks, files and transcripts, and send messages, write notes and manage tasks as you.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "showrunner": {
+      "httpUrl": "https://api.typo.inc/mcp/me"
+    }
+  }
+}

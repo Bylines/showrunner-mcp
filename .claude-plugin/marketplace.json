@@ -1,0 +1,17 @@
+{
+  "name": "showrunner",
+  "owner": {
+    "name": "Showrunner",
+    "email": "team@typo.inc"
+  },
+  "metadata": {
+    "description": "Showrunner's plugin for Claude Code: the Showrunner MCP server and its usage skill."
+  },
+  "plugins": [
+    {
+      "name": "showrunner",
+      "source": "./",
+      "description": "Use your Showrunner workspace from Claude: search and read chats, notes, tasks, files and transcripts, and send messages, write notes and manage tasks as you."
+    }
+  ]
+}

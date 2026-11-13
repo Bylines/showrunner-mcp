@@ -1,0 +1,22 @@
+{
+  "name": "showrunner",
+  "description": "Use your Showrunner workspace from Claude: search and read chats, notes, tasks, files and transcripts, and send messages, write notes and manage tasks as you.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Showrunner",
+    "email": "team@typo.inc",
+    "url": "https://www.showrunner.nyc"
+  },
+  "homepage": "https://www.showrunner.nyc/mcp",
+  "license": "MIT",
+  "keywords": [
+    "showrunner",
+    "messaging",
+    "notes",
+    "tasks",
+    "files",
+    "creative teams"
+  ],
+  "repository": "https://github.com/Bylines/showrunner-mcp",
+  "privacyPolicyUrl": "https://www.showrunner.nyc/privacy"
+}
